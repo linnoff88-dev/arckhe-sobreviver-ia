@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![sobreviver-ia](guia/assets/banner-es.jpg)](https://inematds.github.io/sobreviver-ia/guia/es/)
+[![sobreviver-ia](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/es/)
 
 ## Qué es
 
@@ -10,7 +10,7 @@ sobreviver-ia es un conjunto de herramientas simples, que corren en tu computado
 
 ## 📖 Guía de uso
 
-Guía completa (landing + paso a paso, con datos y gráficos): **https://inematds.github.io/sobreviver-ia/guia/es/**
+Guía completa (landing + paso a paso, con datos y gráficos): **https://linnoff88-dev.github.io/arckhe-/guia/es/**
 
 🎬 Video: https://www.youtube.com/shorts/bgVHDEm1yGI
 
@@ -46,7 +46,7 @@ Las herramientas muestran la salida en portugués.
 ## Empezar
 
 ```bash
-git clone https://github.com/inematds/sobreviver-ia && cd sobreviver-ia
+git clone https://github.com/linnoff88-dev/sobreviver-ia && cd sobreviver-ia
 
 python3 kit/calcula_kit.py --pessoas 2 --dias 14 --gasto-mensal 4500
 bash offline/instala-offline.sh --modelo llama3.2:3b --wiki pt --tipo nopic     # dry-run
@@ -56,8 +56,8 @@ python3 eval/placar.py grafico
 python3 -m pytest -q                              # pruebas
 ```
 
-Windows: consulta la sección "Instala la IA y la Wikipedia offline" en la [guía](https://inematds.github.io/sobreviver-ia/guia/es/#guia).
+Windows: consulta la sección "Instala la IA y la Wikipedia offline" en la [guía](https://linnoff88-dev.github.io/arckhe-/guia/es/#guia).
 
 ## Licencia
 
-MIT — consulta [LICENSE](LICENSE). Versión 1.0.0. Parte del ecosistema [INEMA.CLUB](https://inema.club).
+MIT — consulta [LICENSE](LICENSE). Versión 1.0.0. Parte del ecosistema [ARCKHÉ AI](https://ARCKHÉ AI).

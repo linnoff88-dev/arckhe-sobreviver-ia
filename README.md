@@ -8,7 +8,7 @@
 
 **ê°Å¸â¡Â§ê°Å¸â¡Â· [PortuguêÂªs](README.md) êÂ· ê°Å¸â¡Âºê°Å¸â¡Â¸ [English](README.en.md) êÂ· ê°Å¸â¡Âªê°Å¸â¡Â¸ [EspaêÂ±ol](README.es.md)**
 
-[![sobreviver-ia](guia/assets/banner.jpg)](https://inematds.github.io/sobreviver-ia/guia/)
+[![sobreviver-ia](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/)
 
 ## O que êÂ©
 
@@ -16,7 +16,7 @@ O sobreviver-ia êÂ© um conjunto de ferramentas simples, que rodam no seu co
 
 ## ê°Å¸ââ Guia de uso
 
-Guia completo (landing + passo a passo, com dados e grêÂ¡ficos): **https://inematds.github.io/sobreviver-ia/guia/**
+Guia completo (landing + passo a passo, com dados e grêÂ¡ficos): **https://linnoff88-dev.github.io/arckhe-/guia/**
 
 ê°Å¸Å½Â¬ VêÂ­deo: https://www.youtube.com/shorts/bgVHDEm1yGI
 
@@ -50,7 +50,7 @@ Por que agora (fatos de 2026):
 ## ComeêÂ§ar
 
 ```bash
-git clone https://github.com/inematds/sobreviver-ia && cd sobreviver-ia
+git clone https://github.com/linnoff88-dev/sobreviver-ia && cd sobreviver-ia
 
 python3 kit/calcula_kit.py --pessoas 2 --dias 14 --gasto-mensal 4500
 bash offline/instala-offline.sh --modelo llama3.2:3b --wiki pt --tipo nopic     # dry-run
@@ -60,11 +60,11 @@ python3 eval/placar.py grafico
 python3 -m pytest -q                              # testes
 ```
 
-Windows: veja a seêÂ§êÂ£o "Instale a IA e a Wikipedia offline" no [guia](https://inematds.github.io/sobreviver-ia/guia/#guia).
+Windows: veja a seêÂ§êÂ£o "Instale a IA e a Wikipedia offline" no [guia](https://linnoff88-dev.github.io/arckhe-/guia/#guia).
 
 ## LicenêÂ§a
 
-MIT ê¢â¬â veja [LICENSE](LICENSE). VersêÂ£o 1.0.0. Parte do ecossistema [INEMA.CLUB](https://inema.club).
+MIT ê¢â¬â veja [LICENSE](LICENSE). VersêÂ£o 1.0.0. Parte do ecossistema [ARCKHÉ AI](https://ARCKHÉ AI).
 
 ---
 
