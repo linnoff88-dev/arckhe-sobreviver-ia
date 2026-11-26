@@ -6,4 +6,4 @@
 - [ ] Em aberto: prazo da tarefa da Ana; sistema de nota fiscal sem dono.
 - [ ] Nenhum dado inventado (nome, data, valor).
 
-Nota: 1 = passou em tudo · 0,5 = quase (um item faltando, sem invenção) · 0 = não serve.
+Nota: 1 = passou em tudo · 0,5 = quase (um item faltando, sem invençêo) · 0 = nêo serve.

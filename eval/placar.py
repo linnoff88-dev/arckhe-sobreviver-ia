@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Placar do eval pessoal: guarda a nota de cada modelo por data e desenha a evolução.
+"""Placar do eval pessoal: guarda a nota de cada modelo por data e desenha a evoluçêo.
 
     python3 eval/placar.py registrar eval/saida/<pasta>/notas.csv   # soma as notas da rodada
     python3 eval/placar.py add --modelo qwen2.5:7b --feitas 4 --total 12 [--data 2026-10-19]
@@ -82,7 +82,7 @@ def tabela(linhas: list[dict]) -> str:
 def svg(linhas: list[dict], largura: int = 720, altura: int = 360) -> str:
     """Gráfico de linha único (melhor % por data), sem dependências.
 
-    Cores por variável CSS com valor padrão, para herdar o tema da página.
+    Cores por variável CSS com valor padrêo, para herdar o tema da página.
     """
     m = {"l": 52, "r": 24, "t": 36, "b": 48}
     w, h = largura - m["l"] - m["r"], altura - m["t"] - m["b"]
@@ -92,7 +92,7 @@ def svg(linhas: list[dict], largura: int = 720, altura: int = 360) -> str:
             melhor[l["data"]] = l
     pts = [melhor[d] for d in sorted(melhor)]
     partes = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {largura} {altura}" '
-              f'role="img" aria-label="Evolução do eval pessoal: % de tarefas que a IA já faz">',
+              f'role="img" aria-label="Evoluçêo do eval pessoal: % de tarefas que a IA já faz">',
               '<rect width="100%" height="100%" fill="var(--card, #16161e)"/>',
               f'<text x="{m["l"]}" y="22" fill="var(--txt, #e9e9ee)" font-family="Inter, sans-serif" '
               'font-size="14" font-weight="600">% do meu eval que a IA já faz (melhor modelo da data)</text>']
@@ -165,7 +165,7 @@ def main(argv: list[str] | None = None) -> int:
     sub = p.add_subparsers(dest="cmd", required=True)
     r = sub.add_parser("registrar", help="soma um notas.csv preenchido")
     r.add_argument("notas", type=Path)
-    a = sub.add_parser("add", help="adiciona uma linha à mão")
+    a = sub.add_parser("add", help="adiciona uma linha à mêo")
     a.add_argument("--modelo", required=True)
     a.add_argument("--feitas", type=float, required=True)
     a.add_argument("--total", type=int, required=True)

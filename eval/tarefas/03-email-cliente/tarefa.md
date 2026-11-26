@@ -4,7 +4,7 @@ Leia `contexto/email.txt` (o e-mail do cliente) e `contexto/politica.md` (a pol�
 
 Escreva a resposta, em português, pronta para enviar:
 - tom educado e direto, sem se desculpar em excesso;
-- resolve o pedido dentro da política (não prometa o que a política não permite);
+- resolve o pedido dentro da política (nêo prometa o que a política nêo permite);
 - diz exatamente o próximo passo e o prazo;
 - no máximo 150 palavras;
 - assinatura: "Equipe de Atendimento".

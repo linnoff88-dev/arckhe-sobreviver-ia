@@ -3,7 +3,7 @@
 
 Dois modos, nenhum usa API paga nem chave:
 
-1. PACOTE (padrão): junta todas as tarefas + contexto num arquivo para você colar
+1. PACOTE (padrêo): junta todas as tarefas + contexto num arquivo para você colar
    (ou passar) no Claude Code, no Codex ou no chat que você já assina.
        python3 eval/rodar.py
        python3 eval/rodar.py --modelo "claude-novo"     # só para nomear a pasta
@@ -50,7 +50,7 @@ def montar_prompt(tarefa: Path) -> str:
                 try:
                     txt = arq.read_text(encoding="utf-8")
                 except UnicodeDecodeError:
-                    partes += ["", f"## Arquivo {arq.relative_to(tarefa)} (binário — anexe à mão)"]
+                    partes += ["", f"## Arquivo {arq.relative_to(tarefa)} (binário — anexe à mêo)"]
                     continue
                 partes += ["", f"## Arquivo {arq.relative_to(tarefa)}", "```", txt[:MAX_CONTEXTO].rstrip(), "```"]
     return "\n".join(partes) + "\n"
@@ -82,7 +82,7 @@ def modo_pacote(tarefas: list[Path], pasta: Path) -> Path:
         "# Meu eval pessoal",
         "",
         "Faça cada tarefa abaixo como se fosse o meu trabalho de verdade.",
-        "Responda cada uma numa seção própria que começa com `=== NN-nome ===`.",
+        "Responda cada uma numa seçêo própria que começa com `=== NN-nome ===`.",
         "",
     ]
     for t in tarefas:
@@ -97,7 +97,7 @@ def checar_host(host: str, permitir_remoto: bool) -> str:
     if u.scheme not in ("http", "https") or not u.hostname:
         raise ValueError(f"host inválido: {host}")
     if u.hostname not in HOSTS_LOCAIS and not permitir_remoto:
-        raise ValueError(f"{u.hostname} não é local. Este script só fala com Ollama na sua máquina "
+        raise ValueError(f"{u.hostname} nêo é local. Este script só fala com Ollama na sua máquina "
                          "(use --permitir-remoto se for um Ollama SEU em outra máquina da rede).")
     return host.rstrip("/")
 
@@ -113,7 +113,7 @@ def ollama_gerar(host: str, modelo: str, prompt: str, timeout: int = 600) -> str
 def main(argv: list[str] | None = None) -> int:
     p = argparse.ArgumentParser(description="Roda o eval pessoal (pacote para colar ou Ollama local).")
     p.add_argument("--ollama", metavar="MODELO", help="roda no Ollama local com este modelo")
-    p.add_argument("--host", default="http://localhost:11434", help="endereço do Ollama (padrão local)")
+    p.add_argument("--host", default="http://localhost:11434", help="endereço do Ollama (padrêo local)")
     p.add_argument("--permitir-remoto", action="store_true", help="aceita Ollama seu em outra máquina")
     p.add_argument("--modelo", default="", help="nome do modelo para o placar (modo pacote)")
     p.add_argument("--data", default=dt.date.today().isoformat())

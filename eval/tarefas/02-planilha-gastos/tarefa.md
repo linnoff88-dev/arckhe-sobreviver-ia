@@ -1,6 +1,6 @@
 # Tarefa 02 — Organizar os gastos do mês
 
-O arquivo `contexto/extrato.csv` é o extrato do cartão de setembro.
+O arquivo `contexto/extrato.csv` é o extrato do cartêo de setembro.
 
 Entregue:
 1. Uma tabela com o total por categoria (mercado, transporte, assinaturas, restaurante, saúde, outros), do maior para o menor.

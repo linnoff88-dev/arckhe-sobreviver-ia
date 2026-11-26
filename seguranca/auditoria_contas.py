@@ -11,7 +11,7 @@ CSV (cabeçalho obrigatório):  conta,categoria,metodo,codigos_recuperacao
   metodo: senha | sms | email | app | chave   (chave = passkey/chave física)
   codigos_recuperacao: sim | nao
 
-O arquivo fica só no seu computador. Não guarde senhas nele, só o nome da conta.
+O arquivo fica só no seu computador. Nêo guarde senhas nele, só o nome da conta.
 """
 from __future__ import annotations
 
@@ -71,7 +71,7 @@ def analisar(contas: list[dict]) -> dict:
         if nivel < 3:
             acoes.append(f"trocar {METODOS[c['metodo']][1]} por app autenticador ou passkey")
         if not c["codigos"]:
-            acoes.append("salvar códigos de recuperação")
+            acoes.append("salvar códigos de recuperaçêo")
         if acoes:
             prioridade = PESO[c["categoria"]] * (4 - min(nivel, 3)) + (0 if c["codigos"] else 1)
             pendentes.append({**c, "acoes": acoes, "prioridade": prioridade})
@@ -93,7 +93,7 @@ def relatorio(res: dict) -> str:
           f"- Contas: **{res['total']}**",
           f"- Com app autenticador ou passkey: **{res['fortes']}** ({res['pct_fortes']}%)",
           f"- Ainda no SMS: **{res['sms']}**",
-          f"- Sem códigos de recuperação salvos: **{res['sem_codigos']}**", ""]
+          f"- Sem códigos de recuperaçêo salvos: **{res['sem_codigos']}**", ""]
     if not res["pendentes"]:
         md.append("Tudo em dia. Revise de novo em 6 meses.")
         return "\n".join(md) + "\n"
@@ -128,7 +128,7 @@ def interativo(caminho: Path, entrada=input) -> None:
         met = ""
         while met not in METODOS:
             met = entrada("  método (senha/sms/email/app/chave): ").strip().lower()
-        cod = entrada("  códigos de recuperação salvos? (sim/nao) [nao]: ").strip().lower() or "nao"
+        cod = entrada("  códigos de recuperaçêo salvos? (sim/nao) [nao]: ").strip().lower() or "nao"
         linhas.append((conta, cat, met, "sim" if cod.startswith("s") else "nao"))
     gravar(caminho, linhas)
     print(f"Gravado: {caminho} ({len(linhas)} contas)")
@@ -144,7 +144,7 @@ def main(argv: list[str] | None = None) -> int:
     a = p.parse_args(argv)
     if a.modelo:
         if a.csv.exists():
-            print(f"erro: {a.csv} já existe (não sobrescrevo)", file=sys.stderr)
+            print(f"erro: {a.csv} já existe (nêo sobrescrevo)", file=sys.stderr)
             return 2
         gravar(a.csv, MODELO)
         print(f"Modelo criado: {a.csv}. Edite e rode de novo sem --modelo.")

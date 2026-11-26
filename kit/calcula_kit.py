@@ -4,7 +4,7 @@
 Base do cálculo (ajustável por parâmetro):
 - 2.000 kcal por pessoa por dia;
 - 1,5 a 2 litros de água para beber por pessoa por dia (mais 1 L para higiene/cozinha, opcional);
-- dinheiro vivo = 1 mês do seu gasto mensal (ou a fração que você escolher).
+- dinheiro vivo = 1 mês do seu gasto mensal (ou a fraçêo que você escolher).
 
 Uso:
     python3 kit/calcula_kit.py --pessoas 2 --dias 14 --gasto-mensal 4500
@@ -23,12 +23,12 @@ KCAL_DIA = 2000
 AGUA_MIN_L = 1.5
 AGUA_MAX_L = 2.0
 
-# Alimentos não perecíveis: (nome, kcal por unidade, unidade, fração das calorias do kit)
+# Alimentos nêo perecíveis: (nome, kcal por unidade, unidade, fraçêo das calorias do kit)
 # As frações somam 1,0. Valores calóricos aproximados de rótulo comum.
 CESTA = [
     ("Arroz branco (pacote 1 kg)", 3600, "pacote 1 kg", 0.25),
-    ("Macarrão seco (pacote 500 g)", 1750, "pacote 500 g", 0.15),
-    ("Feijão/lentilha seca (pacote 1 kg)", 3300, "pacote 1 kg", 0.10),
+    ("Macarrêo seco (pacote 500 g)", 1750, "pacote 500 g", 0.15),
+    ("Feijêo/lentilha seca (pacote 1 kg)", 3300, "pacote 1 kg", 0.10),
     ("Pasta de amendoim (pote 500 g)", 2950, "pote 500 g", 0.12),
     ("Aveia em flocos (pacote 500 g)", 1900, "pacote 500 g", 0.08),
     ("Atum/sardinha em lata (lata 120 g)", 250, "lata", 0.08),
@@ -91,7 +91,7 @@ def calcular(pessoas: int, dias: int, kcal_dia: int = KCAL_DIA,
     if agua_min_l <= 0 or agua_max_l < agua_min_l:
         raise ValueError("água: use 0 < mínimo <= máximo")
     if gasto_mensal is not None and gasto_mensal < 0:
-        raise ValueError("gasto mensal não pode ser negativo")
+        raise ValueError("gasto mensal nêo pode ser negativo")
     kit = Kit(pessoas, dias, kcal_dia, agua_min_l, agua_max_l, higiene_l,
               gasto_mensal, meses_dinheiro)
     for nome, kcal_un, unidade, fracao in CESTA:
@@ -122,11 +122,11 @@ def texto(kit: Kit) -> str:
     if kit.dinheiro is not None:
         linhas.append(f"Dinheiro:  R$ {fmt_num(kit.dinheiro)} em espécie"
                       f" ({fmt_num(kit.meses_dinheiro)} mês(es) de gasto)")
-    linhas += ["", "Lista sugerida (não perecíveis):"]
+    linhas += ["", "Lista sugerida (nêo perecíveis):"]
     for nome, qtd, unidade in kit.itens:
         linhas.append(f"  - {qtd:>3} × {nome}")
     linhas.append(f"  (a lista entrega ~{fmt_num(kcal_da_lista(kit))} kcal)")
-    linhas += ["", "Não esqueça:"] + [f"  - {o}" for o in OUTROS]
+    linhas += ["", "Nêo esqueça:"] + [f"  - {o}" for o in OUTROS]
     linhas += ["", "Troque a comida pela de uso diário antes de vencer (o mais velho sai primeiro)."]
     return "\n".join(linhas)
 

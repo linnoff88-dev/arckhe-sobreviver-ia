@@ -5,7 +5,7 @@ Leva cerca de 15 minutos para planejar e uma ida ao mercado para montar.
 Calcule as quantidades da sua casa com `python3 kit/calcula_kit.py --pessoas N --dias 14`.
 
 ## Comida (2.000 kcal por pessoa por dia)
-- [ ] Não perecíveis para 14 dias (arroz, macarrão, feijão, pasta de amendoim, aveia, enlatados, leite em pó)
+- [ ] Nêo perecíveis para 14 dias (arroz, macarrêo, feijêo, pasta de amendoim, aveia, enlatados, leite em pó)
 - [ ] Abridor de latas manual
 - [ ] Forma de cozinhar sem a rede: fogareiro + gás de reserva
 - [ ] Comida para pets, bebês e dietas especiais da casa
@@ -28,26 +28,26 @@ Calcule as quantidades da sua casa com `python3 kit/calcula_kit.py --pessoas N -
 - [ ] Extintor em casa (ABC), dentro da validade, num lugar que todos conhecem
 - [ ] Detector de fumaça com bateria testada
 
-## Energia, luz e comunicação
+## Energia, luz e comunicaçêo
 - [ ] Lanterna para cada adulto + pilhas de reserva
 - [ ] Rádio a pilha ou a manivela (notícias sem internet)
 - [ ] Power bank carregado (e cabo certo de cada celular)
 - [ ] Velas e fósforos/isqueiro, guardados longe de criança
 - [ ] Carregador solar ou de carro, se tiver
 
-## Informação offline
+## Informaçêo offline
 - [ ] IA local + Wikipedia offline instaladas (`offline/instala-offline.sh`)
 - [ ] Números importantes anotados em papel (família, vizinhos, médico, seguro)
 - [ ] Cópia de documentos em pen drive guardado
 
 ## Segurança digital
 - [ ] MFA com app autenticador nas contas principais (`seguranca/checklist-mfa.md`)
-- [ ] Códigos de recuperação impressos e guardados junto do dinheiro
+- [ ] Códigos de recuperaçêo impressos e guardados junto do dinheiro
 
 ## Pessoas
 - [ ] Combinado de ponto de encontro da família
 - [ ] Conhecer pelo menos dois vizinhos pelo nome e ter o contato deles
 - [ ] Quem da rua precisa de ajuda (idoso, pessoa sozinha, criança pequena)?
 
-## Revisão
+## Revisêo
 - [ ] Revisar este checklist a cada 6 meses (marque no calendário)

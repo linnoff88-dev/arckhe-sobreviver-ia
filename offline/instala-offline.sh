@@ -1,26 +1,26 @@
 #!/usr/bin/env bash
 # instala-offline.sh — IA local (Ollama) + Wikipedia offline (Kiwix) para Linux e macOS.
 #
-# PADRÃO = --dry-run: só mostra o que faria e quanto vai ocupar. Nada é baixado.
+# PADRêO = --dry-run: só mostra o que faria e quanto vai ocupar. Nada é baixado.
 # Para instalar de verdade, rode com --instalar.
 #
 # Uso:
-#   bash offline/instala-offline.sh                         # dry-run com o padrão
+#   bash offline/instala-offline.sh                         # dry-run com o padrêo
 #   bash offline/instala-offline.sh --modelo qwen2.5:7b --wiki pt --tipo nopic
 #   bash offline/instala-offline.sh --wiki pt,en --tipo mini --destino ~/offline --instalar
 #
 # Opções:
-#   --modelo NOME     modelo do Ollama (padrão llama3.2:3b). Ex.: qwen2.5:7b, qwen2.5:3b, gemma3:4b
-#   --wiki LISTA      idiomas da Wikipedia separados por vírgula: pt, en, es (padrão pt)
+#   --modelo NOME     modelo do Ollama (padrêo llama3.2:3b). Ex.: qwen2.5:7b, qwen2.5:3b, gemma3:4b
+#   --wiki LISTA      idiomas da Wikipedia separados por vírgula: pt, en, es (padrêo pt)
 #   --tipo TIPO       mini (só o começo dos artigos) | nopic (texto completo, sem fotos) | maxi (com fotos)
-#   --destino DIR     pasta dos arquivos .zim (padrão ~/offline)
-#   --sem-ollama      não instala Ollama nem modelo
-#   --sem-wiki        não instala Kiwix nem Wikipedia
+#   --destino DIR     pasta dos arquivos .zim (padrêo ~/offline)
+#   --sem-ollama      nêo instala Ollama nem modelo
+#   --sem-wiki        nêo instala Kiwix nem Wikipedia
 #   --instalar        executa de verdade (sem isso é sempre dry-run)
-#   --porta N         porta do kiwix-serve no comando final (padrão 8088)
+#   --porta N         porta do kiwix-serve no comando final (padrêo 8088)
 #
 # Downloads: ollama.com (instalador e modelo) e download.kiwix.org (ZIM + kiwix-tools).
-# Não usa nenhuma chave de API. Os tamanhos são aproximados (mudam a cada edição mensal).
+# Nêo usa nenhuma chave de API. Os tamanhos sêo aproximados (mudam a cada ediçêo mensal).
 set -euo pipefail
 
 MODELO="llama3.2:3b"; WIKI="pt"; TIPO="nopic"; DESTINO="$HOME/offline"
@@ -38,7 +38,7 @@ while [ $# -gt 0 ]; do
     --instalar) DRY=0; shift;;
     --dry-run) DRY=1; shift;;
     -h|--help) sed -n '2,24p' "$0"; exit 0;;
-    *) echo "opção desconhecida: $1" >&2; exit 2;;
+    *) echo "opçêo desconhecida: $1" >&2; exit 2;;
   esac
 done
 
@@ -54,7 +54,7 @@ tamanho_modelo() {
   esac
 }
 
-# Tamanho aproximado do ZIM wikipedia_<lang>_all_<tipo> (GB, edição 2026)
+# Tamanho aproximado do ZIM wikipedia_<lang>_all_<tipo> (GB, ediçêo 2026)
 tamanho_zim() {
   case "$1_$2" in
     en_mini) echo 11;; en_nopic) echo 55;; en_maxi) echo 110;;
@@ -107,10 +107,10 @@ if [ "$KIWIX" -eq 1 ]; then
     T=$(tamanho_zim "$L" "$TIPO"); soma "$T"
     BASE="https://download.kiwix.org/zim/wikipedia"
     PADRAO="wikipedia_${L}_all_${TIPO}_AAAA-MM.zim"
-    echo "  Wikipedia $L/$TIPO: ~${T} GB  ($BASE/$PADRAO — a edição mais recente)"
+    echo "  Wikipedia $L/$TIPO: ~${T} GB  ($BASE/$PADRAO — a ediçêo mais recente)"
     if [ "$DRY" -eq 0 ]; then
       ARQ=$(curl -fsSL "$BASE/" | grep -o "wikipedia_${L}_all_${TIPO}_[0-9-]*\.zim" | sort -u | tail -1)
-      [ -n "$ARQ" ] || { echo "  não achei o arquivo de $L/$TIPO na listagem" >&2; continue; }
+      [ -n "$ARQ" ] || { echo "  nêo achei o arquivo de $L/$TIPO na listagem" >&2; continue; }
       fazer "curl -fL -C - -o '$DESTINO/$ARQ' '$BASE/$ARQ'"
       ZIMS+=("$DESTINO/$ARQ")
     else
