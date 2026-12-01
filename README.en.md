@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![sobreviver-ia](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/en/)
+[![sobreviver-ia](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-sobreviver-ia/guia/en/)
 
 ## What it is
 
@@ -12,7 +12,7 @@ The tools print their output in Portuguese.
 
 ## 📖 User guide
 
-Full guide (landing + step by step, with data and charts): **https://linnoff88-dev.github.io/arckhe-/guia/en/**
+Full guide (landing + step by step, with data and charts): **https://linnoff88-dev.github.io/arckhe-sobreviver-ia/guia/en/**
 
 🎬 Video: https://www.youtube.com/shorts/bgVHDEm1yGI
 
@@ -46,7 +46,7 @@ Why now (2026 facts):
 ## Get started
 
 ```bash
-git clone https://github.com/linnoff88-dev/sobreviver-ia && cd sobreviver-ia
+git clone https://github.com/linnoff88-dev/arckhe-sobreviver-ia && cd sobreviver-ia
 
 python3 kit/calcula_kit.py --pessoas 2 --dias 14 --gasto-mensal 4500
 bash offline/instala-offline.sh --modelo llama3.2:3b --wiki pt --tipo nopic     # dry-run
@@ -56,7 +56,7 @@ python3 eval/placar.py grafico
 python3 -m pytest -q                              # tests
 ```
 
-Windows: see the "Install the AI and Wikipedia offline" section in the [guide](https://linnoff88-dev.github.io/arckhe-/guia/en/#guia).
+Windows: see the "Install the AI and Wikipedia offline" section in the [guide](https://linnoff88-dev.github.io/arckhe-sobreviver-ia/guia/en/#guia).
 
 ## License
 

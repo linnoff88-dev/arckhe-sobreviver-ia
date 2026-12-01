@@ -1,34 +1,35 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>sobreviver-ia — how to protect yourself over the next 2 years of AI</title>
 <meta name="description" content="A kit of local tools to get through the next 2 years of AI: a 14-day kit, offline AI and Wikipedia, MFA without SMS, a personal eval and a 90-day plan for income and identity.">
-<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-/capa/capa.png">
-<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-/guia/">
-<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-/guia/en/">
-<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-/guia/es/">
+<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-sobreviver-ia/arckhe-/capa/capa.png">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-sobreviver-ia/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-sobreviver-ia/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-sobreviver-ia/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#FACC15; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
-    --ambfill:#FACC15; --ambsoft:rgba(250,204,21,.13); --old:#55555f;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
+    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
+    --ambfill:#6C67BD; --ambsoft:rgba(250,204,21,.13); --old:#55555f;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#a16207; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
-    --ambfill:#EAB308; --ambsoft:#FEF9C3; --old:#b8bac4;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
+    --ambfill:#6C67BD; --ambsoft:#6C67BD; --old:#b8bac4;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
   body.light pre{background:#0e0e14;color:#d6d6e0}
   body.light pre .c{color:#8a8a98}
-  body.light .btn:not(.ghost),body.light .step .b{background:#FACC15}
+  body.light .btn:not(.ghost),body.light .step .b{background:#6C67BD}
   *{box-sizing:border-box}
   html{scroll-behavior:smooth}
   body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.65 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
@@ -55,7 +56,7 @@
   .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:var(--ambsoft)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   @media(max-width:900px){nav .links a.sec{display:none}}
   @media(max-width:520px){nav .wrap{gap:8px;padding:8px 14px;height:auto;flex-wrap:wrap} nav .links{gap:8px;margin-left:0;width:100%;justify-content:space-between} nav .btn{padding:.45em .7em;font-size:.82rem} .tgl{width:34px;height:34px}}
@@ -85,11 +86,11 @@
   .flow span{background:var(--bg2);border:1px solid var(--line);border-radius:999px;padding:.45em .9em;font-size:.85rem;font-family:Sora;font-weight:600}
   .flow .arr{color:var(--amb);border:none;background:none;padding:0 .1em}
   pre{background:#0a0a0e;border:1px solid var(--line);border-radius:12px;padding:16px 18px;overflow:auto;font-size:.86rem;line-height:1.6;color:#d6d6e0}
-  pre .c{color:#7c7c8a} pre .k{color:#f0c070} pre .s{color:#9ece6a}
+  pre .c{color:#7c7c8a} pre .k{color:#aa85b1} pre .s{color:#9ece6a}
   .step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:30px}
   .step>div,.card{min-width:0}
   p code,li code,td code{overflow-wrap:anywhere}
-  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .7em}
   .phase{display:flex;gap:14px;padding:16px 0;border-bottom:1px solid var(--line)}
@@ -159,7 +160,7 @@
     <a class="sec" href="#plano">Plan</a>
     <span class="lang"><a href="../">PT</a><a class="on" href="./">EN</a><a href="../es/">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="Toggle theme" title="Toggle theme">🌙</button>
-    <a class="btn" href="https://github.com/linnoff88-dev/sobreviver-ia" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-sobreviver-ia" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -172,10 +173,10 @@
       <p class="lead">Three risk horizons, one kit for each: a prepared home, locked-down accounts, measured work and a 90-day plan.</p>
       <div class="cta">
         <a class="btn" href="#guia">Start the guide</a>
-        <a class="btn ghost" href="https://github.com/linnoff88-dev/sobreviver-ia" target="_blank" rel="noopener">View on GitHub</a>
+        <a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-sobreviver-ia" target="_blank" rel="noopener">View on GitHub</a>
       </div>
     </div>
-    <figure><img src="../assets/banner-en.jpg" alt="Banner: Survive AI — the next 2 years in 3 horizons: security, income and identity"></figure>
+    <figure><img src="../assets/../capa/capa.png" alt="Banner: Survive AI — the next 2 years in 3 horizons: security, income and identity"></figure>
   </div>
 </header>
 
@@ -188,7 +189,7 @@
   <span class="chip">Video</span>
   <h2>Watch the explainer</h2>
   <p class="sub">The project explained in a few minutes.</p>
-  <div style="position:relative;width:min(360px,100%);aspect-ratio:9/16;margin:0 auto;border-radius:16px;overflow:hidden;border:1px solid var(--line,#272730)"><iframe src="https://www.youtube.com/embed/bgVHDEm1yGI" title="Watch the explainer" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen></iframe></div>
+  <div style="position:relative;width:min(360px,100%);aspect-ratio:9/16;margin:0 auto;border-radius:16px;overflow:hidden;border:1px solid var(--line,#26263a)"><iframe src="https://www.youtube.com/embed/bgVHDEm1yGI" title="Watch the explainer" style="position:absolute;inset:0;width:100%;height:100%;border:0" loading="lazy" allowfullscreen></iframe></div>
 </div></section>
 
 
@@ -196,7 +197,7 @@
   <span class="chip">What it is</span>
   <h2>Three risk horizons</h2>
   <p class="sub">The risk does not arrive all at once. In the short term it is about security; in the medium term, work and income; in the long term, beliefs and identity. Each horizon has its own part of the repository.</p>
-  <figure class="ill"><img src="../assets/banner-grade-en.jpg" alt="Banner with the 6 kit items: 14-day kit, Offline AI, MFA not SMS, Personal eval, Own something, People" loading="lazy"></figure>
+  <figure class="ill"><img src="../assets/../capa/capa.png" alt="Banner with the 6 kit items: 14-day kit, Offline AI, MFA not SMS, Personal eval, Own something, People" loading="lazy"></figure>
   <div class="tl">
     <div class="card"><span class="when">Now · weeks</span><h3>🏠 Short term: security</h3><p>Attacks on internet-connected systems are getting cheaper and more common. Prepare your home for a few days without the usual services and move your accounts off SMS.</p>
       <ul><li><code>kit/</code> food, water, cash</li><li><code>offline/</code> AI and Wikipedia without internet</li><li><code>seguranca/</code> MFA and audit</li></ul></div>
@@ -327,7 +328,7 @@
   <h2>What you need</h2>
   <p class="sub">Only the first one is required.</p>
   <div class="grid g3">
-    <div class="card"><h3>Python 3.9+</h3><p>For the kit, audit and eval tools. No extra libraries (matplotlib is optional, only for the scoreboard PNG).</p><pre><span class="k">git clone</span> <span class="s">https://github.com/linnoff88-dev/sobreviver-ia</span>
+    <div class="card"><h3>Python 3.9+</h3><p>For the kit, audit and eval tools. No extra libraries (matplotlib is optional, only for the scoreboard PNG).</p><pre><span class="k">git clone</span> <span class="s">https://github.com/linnoff88-dev/arckhe-sobreviver-ia</span>
 <span class="k">cd</span> sobreviver-ia</pre></div>
     <div class="card"><h3>Disk space</h3><p>For the offline AI: 2 to 5 GB for the model + from 2.5 GB (Wikipedia pt "mini") to 110 GB (en "maxi"). The script shows the total first.</p><pre><span class="k">df -h</span> ~   <span class="c"># how much is left</span></pre></div>
     <div class="card"><h3>Optional: Ollama</h3><p>To run the eval on a local model. For cloud models, use Claude Code, Codex or the chat you already subscribe to.</p><pre><span class="k">ollama</span> list  <span class="c"># already have it?</span></pre></div>
@@ -419,7 +420,7 @@
   <div class="wrap">
     <div class="pill">Python 3</div><div class="pill">Bash</div><div class="pill">Ollama</div><div class="pill">Kiwix</div><div class="pill">MIT</div>
     <p style="margin-top:18px">sobreviver-ia v1.0.0 · all local, no API key ·
-      <a href="https://github.com/linnoff88-dev/sobreviver-ia">linnoff88-dev/sobreviver-ia</a> ·
+      <a href="https://github.com/linnoff88-dev/arckhe-sobreviver-ia">linnoff88-dev/sobreviver-ia</a> ·
       <a href="https://ARCKHÉ AI">ARCKHÉ AI</a></p>
   </div>
 </footer>

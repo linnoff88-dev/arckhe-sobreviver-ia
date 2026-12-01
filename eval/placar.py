@@ -93,18 +93,18 @@ def svg(linhas: list[dict], largura: int = 720, altura: int = 360) -> str:
     pts = [melhor[d] for d in sorted(melhor)]
     partes = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {largura} {altura}" '
               f'role="img" aria-label="Evoluçêo do eval pessoal: % de tarefas que a IA já faz">',
-              '<rect width="100%" height="100%" fill="var(--card, #16161e)"/>',
-              f'<text x="{m["l"]}" y="22" fill="var(--txt, #e9e9ee)" font-family="Inter, sans-serif" '
+              '<rect width="100%" height="100%" fill="var(--card, #1a1a2e)"/>',
+              f'<text x="{m["l"]}" y="22" fill="var(--txt, #e8e6e0)" font-family="Inter, sans-serif" '
               'font-size="14" font-weight="600">% do meu eval que a IA já faz (melhor modelo da data)</text>']
     for v in (0, 25, 50, 75, 100):
         y = m["t"] + h - h * v / 100
         partes.append(f'<line x1="{m["l"]}" x2="{m["l"] + w}" y1="{y:.1f}" y2="{y:.1f}" '
-                      'stroke="var(--line, #272730)" stroke-width="1"/>')
-        partes.append(f'<text x="{m["l"] - 8}" y="{y + 4:.1f}" text-anchor="end" fill="var(--mut, #9a9aa6)" '
+                      'stroke="var(--line, #26263a)" stroke-width="1"/>')
+        partes.append(f'<text x="{m["l"] - 8}" y="{y + 4:.1f}" text-anchor="end" fill="var(--mut, #9a97a8)" '
                       f'font-family="Inter, sans-serif" font-size="12">{v}%</text>')
     if not pts:
         partes.append(f'<text x="{m["l"] + w / 2}" y="{m["t"] + h / 2}" text-anchor="middle" '
-                      'fill="var(--mut, #9a9aa6)" font-family="Inter, sans-serif" font-size="14">'
+                      'fill="var(--mut, #9a97a8)" font-family="Inter, sans-serif" font-size="14">'
                       'sem dados ainda</text></svg>')
         return "\n".join(partes)
     n = len(pts)
@@ -120,11 +120,11 @@ def svg(linhas: list[dict], largura: int = 720, altura: int = 360) -> str:
     for i, (x, y, p) in enumerate(xy):
         partes.append(f'<g><title>{escape(p["data"])} · {escape(p["modelo"])} · {p["pct"]:g}%</title>'
                       f'<circle cx="{x:.1f}" cy="{y:.1f}" r="5" fill="var(--amb, #FACC15)" '
-                      'stroke="var(--card, #16161e)" stroke-width="2"/></g>')
-        partes.append(f'<text x="{x:.1f}" y="{m["t"] + h + 20}" text-anchor="middle" fill="var(--mut, #9a9aa6)" '
+                      'stroke="var(--card, #1a1a2e)" stroke-width="2"/></g>')
+        partes.append(f'<text x="{x:.1f}" y="{m["t"] + h + 20}" text-anchor="middle" fill="var(--mut, #9a97a8)" '
                       f'font-family="Inter, sans-serif" font-size="12">{escape(p["data"][5:])}</text>')
         if i in (0, n - 1):  # rótulo direto só no primeiro e no último ponto
-            partes.append(f'<text x="{x:.1f}" y="{y - 12:.1f}" text-anchor="middle" fill="var(--txt, #e9e9ee)" '
+            partes.append(f'<text x="{x:.1f}" y="{y - 12:.1f}" text-anchor="middle" fill="var(--txt, #e8e6e0)" '
                           f'font-family="Inter, sans-serif" font-size="13" font-weight="600">{p["pct"]:g}%</text>')
     partes.append("</svg>")
     return "\n".join(partes)
@@ -142,14 +142,14 @@ def png(linhas: list[dict], destino: Path) -> bool:
         melhor[l["data"]] = max(melhor.get(l["data"], 0), l["pct"])
     datas = sorted(melhor)
     fig, ax = plt.subplots(figsize=(7.2, 3.6), dpi=150)
-    fig.patch.set_facecolor("#16161e")
-    ax.set_facecolor("#16161e")
+    fig.patch.set_facecolor("#1a1a2e")
+    ax.set_facecolor("#1a1a2e")
     ax.plot(datas, [melhor[d] for d in datas], color="#FACC15", lw=2, marker="o", ms=6)
     ax.set_ylim(0, 100)
-    ax.set_ylabel("% do eval", color="#9a9aa6")
-    ax.set_title("% do meu eval que a IA já faz", color="#e9e9ee", loc="left", fontsize=11)
-    ax.tick_params(colors="#9a9aa6", labelsize=8)
-    ax.grid(axis="y", color="#272730", lw=1)
+    ax.set_ylabel("% do eval", color="#9a97a8")
+    ax.set_title("% do meu eval que a IA já faz", color="#e8e6e0", loc="left", fontsize=11)
+    ax.tick_params(colors="#9a97a8", labelsize=8)
+    ax.grid(axis="y", color="#26263a", lw=1)
     for s in ax.spines.values():
         s.set_visible(False)
     fig.autofmt_xdate()
