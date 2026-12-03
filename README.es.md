@@ -60,4 +60,4 @@ Windows: consulta la sección "Instala la IA y la Wikipedia offline" en la [guí
 
 ## Licencia
 
-MIT — consulta [LICENSE](LICENSE). Versión 1.0.0. Parte del ecosistema [ARCKHÉ AI](https://ARCKHÉ AI).
+MIT — consulta [LICENSE](LICENSE). Versión 1.0.0. Parte del ecosistema [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/).
