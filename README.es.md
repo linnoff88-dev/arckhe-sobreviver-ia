@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![sobreviver-ia](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-sobreviver-ia/guia/es/)
+[![sobreviver-ia](https://linnoff88-dev.github.io/arckhe-sobreviver-ia/guia/)](https://linnoff88-dev.github.io/arckhe-sobreviver-ia/guia/es/)
 
 ## Qué es
 
