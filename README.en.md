@@ -56,7 +56,7 @@ python3 eval/placar.py grafico
 python3 -m pytest -q                              # tests
 ```
 
-Windows: see the "Install the AI and Wikipedia offline" section in the [guide](https://linnoff88-dev.github.io/arckhe-sobreviver-ia/guia/en/#guia).
+Windows: see the "Install the AI and Wikipedia offline" section in the [guide](https://linnoff88-dev.github.io/arckhe-sobreviver-ia/guia/en/#guia/).
 
 ## License
 
